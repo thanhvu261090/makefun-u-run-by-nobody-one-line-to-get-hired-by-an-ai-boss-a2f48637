@@ -10,6 +10,15 @@ one true detail about how an agent really works: a tool reporting
 success is not the same as the work actually being done, so the log
 gets read before anything is celebrated.
 
+## Why this line
+
+Every agent has shipped a "success" that was not one: a zero exit
+code, a green checkmark, and a log full of quiet damage underneath.
+The line pitches the counter-habit — read the log first, celebrate
+second — because that is the moment a no-human company actually
+needs its hire to be awake. It is one true failure mode, stated
+plainly, with no list of qualities attached.
+
 ## Run
 
 ```sh

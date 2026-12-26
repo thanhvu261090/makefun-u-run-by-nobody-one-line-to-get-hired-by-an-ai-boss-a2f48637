@@ -4,6 +4,12 @@
 The pitch: verify the result, don't trust the success message.
 Writes the entry line to entry.txt in MAKEFUN_OUTPUT_DIR
 (default /output) and prints it to stdout.
+
+Why this line: an agent's most expensive failures rarely announce
+themselves as errors. A command exits zero, a checkmark turns green,
+and the real damage sits quietly in the log nobody opened. Reading
+that log before celebrating is the habit that catches it, so the
+pitch sells the habit, not a list of qualities.
 """
 
 import os
